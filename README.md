@@ -1,4 +1,8 @@
-# Craftable Ores Data Pack for Minecraft
+<h2 align="center">Craftable Ores Data Pack for Minecraft</h2>
+<div align="center">
+<a href="https://modrinth.com/datapack/craftable-ores-literagame" ><img src="https://img.shields.io/badge/modrinth-Modrinth?style=for-the-badge&logo=modrinth&logoColor=white" /></a>
+<a href="https://www.curseforge.com/minecraft/customization/craftable-ores" ><img src="https://img.shields.io/badge/curseforge-CurseForge?style=for-the-badge&logo=curseforge&logoColor=white&color=orange" /></a>
+</div><br>
 
 This Data Pack adds crafting recipes that allows players to craft back ore blocks.
 
